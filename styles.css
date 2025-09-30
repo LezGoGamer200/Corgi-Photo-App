@@ -1,0 +1,32 @@
+body {
+  background-color: bisque;
+  margin: 0;
+  padding: 0;
+  border: 10 px, solid;
+  border-color: black;
+}
+.titles {
+  text-align: center;
+  font-family: Arial;
+  color: blue;
+  text-decoration: underline;
+  text-decoration-color: black;
+}
+.titles .ts1 {
+  font-family: Lucida Sans;
+}
+img {
+  padding-left: 36.5%;
+  padding-right: 50%;
+}
+img.sploot_pic {
+  padding-left: 43%;
+  padding-right: 43%;
+}
+ol,
+ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
